@@ -1,37 +1,47 @@
 # Hi, I'm Adit 👋
 
-I'm a software developer building web applications and data-driven tools. My work spans frontend and backend development, geospatial and statistical workflows, automation, dashboards, and AI-assisted applications.
+**Software Developer | Web Applications · Data & Geospatial Tools · Automation**
 
-- **Languages:** TypeScript, JavaScript, Python, and Go; also HTML, PHP, and SQL
-- **Focus:** Web applications, geospatial tools, data and statistics, automation, and AI-assisted products
-- **Web stack:** Node.js, React, Next.js, and Hapi
-- **Currently learning:** Cloud technologies for backend applications
-- **Ask me about:** JavaScript, web development, and practical data tools
-- **Email:** [adit.widi@gmail.com](mailto:adit.widi@gmail.com)
+I build practical software that turns complex workflows and data into useful products. My experience spans full-stack web development, public-service and health-data systems, geospatial applications, automation, and AI-assisted tools. I enjoy collaborating with teams to take ideas from problem discovery through implementation.
+
+**Core stack:** TypeScript · JavaScript · Python · Go · React · Next.js · Node.js · PostgreSQL
+
+## Selected work
+
+### [TERDATA — Posyandu information system](https://github.com/aditwidi/terdata)
+A web-based information system designed to support Posyandu operations and the management of maternal, child, and community-health service data.
+
+- **Built with:** TypeScript, Next.js, React, Drizzle ORM, and PostgreSQL
+- [Open the project](https://github.com/aditwidi/terdata) · [Try the web app](https://terdata-development.vercel.app)
+
+### [Team Nexus — More than a Hack 2027](https://github.com/aditwidi/mtah2027-team-nexus)
+Team entry for a frame-level football ball-possession challenge, producing a possession label for each video frame.
+
+- **Approach:** Evidence-based per-frame scores with structured Viterbi decoding
+- **Documented public-window result:** macro-F1 0.8073 · spell-F1 0.4941
+- [Explore the submission, evaluation, and reproducibility notes](https://github.com/aditwidi/mtah2027-team-nexus)
+
+### [SIREMA — Campus media request system](https://github.com/aditwidi/sirema-public)
+A collaborative university software-engineering project to help a campus media organization manage requests for coverage, design, video editing, and related services.
+
+- **Built with:** Laravel, PHP, and JavaScript
+- [Explore the project](https://github.com/aditwidi/sirema-public)
+
+## What I bring
+
+- **Full-stack delivery:** building user-facing web applications and backend workflows
+- **Data-focused problem solving:** statistical, geospatial, and operational data tools
+- **Automation:** reducing repetitive steps with practical scripts and applications
+- **Team collaboration:** communicating clearly, documenting decisions, and making work reproducible
 
 ## Technologies
 
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" title="JavaScript" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" /></a>
-  <a href="https://nodejs.org/"><img alt="Node.js" title="Node.js" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" /></a>
-  <a href="https://react.dev/"><img alt="React" title="React" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /></a>
-  <a href="https://nextjs.org/"><img alt="Next.js" title="Next.js" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" /></a>
-  <a href="https://hapi.dev/"><img alt="Hapi" title="Hapi" height="32" src="https://avatars.githubusercontent.com/u/3774533?s=200&amp;v=4" /></a>
-</p>
+**Languages:** TypeScript · JavaScript · Python · Go · PHP · SQL
 
-## GitHub statistics
+**Web:** React · Next.js · Node.js · Laravel
 
-<p>
-  <a href="https://github.com/aditwidi">
-    <img height="165" alt="Adit's GitHub statistics" src="https://github-readme-stats-eight-theta.vercel.app/api?username=aditwidi&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true" />
-  </a>
-  <a href="https://github.com/aditwidi">
-    <img height="165" alt="Most-used programming languages in Adit's public repositories" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aditwidi&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" />
-  </a>
-</p>
+**Data & infrastructure:** PostgreSQL · Drizzle ORM · Docker
 
-## Find me online
+## Let's connect
 
-- [LinkedIn](https://linkedin.com/in/adityawn/)
-- [Instagram](https://instagram.com/ditya_wn/)
-- [Email](mailto:adit.widi@gmail.com)
+Interested in a role, a product collaboration, or building useful data and web tools together? [Email me](mailto:adit.widi@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/adityawn/).
