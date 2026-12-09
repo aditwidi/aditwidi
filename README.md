@@ -1,6 +1,6 @@
 # Hi, I'm Adit 👋
 
-**Software Developer | Web Applications · Data & Geospatial Tools · Automation**
+**Full-Stack Developer with 2+ years of experience | Web Applications · Data & Geospatial Tools · Automation**
 
 I build practical software that turns complex workflows and data into useful products. My experience spans full-stack web development, public-service and health-data systems, geospatial applications, automation, and AI-assisted tools. I enjoy collaborating with teams to take ideas from problem discovery through implementation.
 
@@ -23,12 +23,14 @@ I build practical software that turns complex workflows and data into useful pro
 
 ## GitHub stats
 
+These cards are generated from my **public repositories** and refreshed weekly.
+
 <p>
   <a href="https://github.com/aditwidi">
-    <img height="165" alt="Adit's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=aditwidi&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true" />
+    <img width="49%" alt="Public GitHub projects, stars, and languages" src="assets/profile/github-stats.svg" />
   </a>
   <a href="https://github.com/aditwidi">
-    <img height="165" alt="Most-used programming languages in Adit's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditwidi&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" />
+    <img width="49%" alt="Top programming languages in public repositories" src="assets/profile/top-languages.svg" />
   </a>
 </p>
 
