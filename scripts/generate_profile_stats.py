@@ -18,12 +18,22 @@ HEADERS = {
     "Accept": "application/vnd.github+json",
     "User-Agent": "aditwidi-profile-stats-generator",
 }
+# Use the scheduled job's least-privilege stored token to avoid anonymous API rate limits.
+# The API requests only public endpoints; private repo data is never queried.
+if os.environ.get("GITHUB_READ_TOKEN"):
+    HEADERS["Authorization"] = f"Bearer {os.environ['GITHUB_READ_TOKEN']}"
 
 
 def get_json(url: str):
     request = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return json.load(response)
+    except urllib.error.HTTPError as error:
+        # Do not dump request headers: they include the secret authorization value.
+        if error.code == 403 and error.headers.get("X-RateLimit-Remaining") == "0":
+            raise RuntimeError("GitHub API rate limit is exhausted; authenticated token may lack public repository access.") from None
+        raise RuntimeError(f"GitHub API request failed with HTTP {error.code} for {url.split('?')[0]}") from None
 
 
 def fetch_repositories() -> list[dict]:
