@@ -23,7 +23,7 @@ I build practical software that turns complex workflows and data into useful pro
 
 ## GitHub stats
 
-These cards are generated from my **public repositories** and refreshed weekly.
+These cards summarize data from my **public repositories**.
 
 <p>
   <a href="https://github.com/aditwidi">
