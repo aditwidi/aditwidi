@@ -4,7 +4,7 @@
 
 I build practical software that turns complex workflows and data into useful products. My experience spans full-stack web development, public-service and health-data systems, geospatial applications, automation, and AI-assisted tools. I enjoy collaborating with teams to take ideas from problem discovery through implementation.
 
-**Core stack:** TypeScript · JavaScript · Python · Go · React · Next.js · Node.js · PostgreSQL
+**Core stack:** TypeScript · JavaScript · Python · Go · Bun · React · TanStack · Astro · Hono · PostgreSQL
 
 ## What I bring
 
@@ -17,7 +17,7 @@ I build practical software that turns complex workflows and data into useful pro
 
 **Languages:** TypeScript · JavaScript · Python · Go · PHP · SQL
 
-**Web:** React · Next.js · Node.js · Laravel
+**Web:** React · Next.js · TanStack · TanStack Router · Astro · Hono · Bun · Node.js · Laravel
 
 **Data & infrastructure:** PostgreSQL · Drizzle ORM · Docker
 
