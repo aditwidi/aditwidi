@@ -6,27 +6,6 @@ I build practical software that turns complex workflows and data into useful pro
 
 **Core stack:** TypeScript · JavaScript · Python · Go · React · Next.js · Node.js · PostgreSQL
 
-## Selected work
-
-### [TERDATA — Posyandu information system](https://github.com/aditwidi/terdata)
-A web-based information system designed to support Posyandu operations and the management of maternal, child, and community-health service data.
-
-- **Built with:** TypeScript, Next.js, React, Drizzle ORM, and PostgreSQL
-- [Open the project](https://github.com/aditwidi/terdata) · [Try the web app](https://terdata-development.vercel.app)
-
-### [Team Nexus — More than a Hack 2027](https://github.com/aditwidi/mtah2027-team-nexus)
-Team entry for a frame-level football ball-possession challenge, producing a possession label for each video frame.
-
-- **Approach:** Evidence-based per-frame scores with structured Viterbi decoding
-- **Documented public-window result:** macro-F1 0.8073 · spell-F1 0.4941
-- [Explore the submission, evaluation, and reproducibility notes](https://github.com/aditwidi/mtah2027-team-nexus)
-
-### [SIREMA — Campus media request system](https://github.com/aditwidi/sirema-public)
-A collaborative university software-engineering project to help a campus media organization manage requests for coverage, design, video editing, and related services.
-
-- **Built with:** Laravel, PHP, and JavaScript
-- [Explore the project](https://github.com/aditwidi/sirema-public)
-
 ## What I bring
 
 - **Full-stack delivery:** building user-facing web applications and backend workflows
@@ -41,6 +20,17 @@ A collaborative university software-engineering project to help a campus media o
 **Web:** React · Next.js · Node.js · Laravel
 
 **Data & infrastructure:** PostgreSQL · Drizzle ORM · Docker
+
+## GitHub stats
+
+<p>
+  <a href="https://github.com/aditwidi">
+    <img height="165" alt="Adit's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=aditwidi&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true" />
+  </a>
+  <a href="https://github.com/aditwidi">
+    <img height="165" alt="Most-used programming languages in Adit's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditwidi&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" />
+  </a>
+</p>
 
 ## Let's connect
 
