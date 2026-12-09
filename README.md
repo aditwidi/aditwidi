@@ -1,11 +1,12 @@
 # Hi, I'm Adit 👋
 
-I'm a software engineer interested in building web and mobile applications with JavaScript. I enjoy working across the frontend and backend, and I'm currently learning more about cloud technologies for backend applications.
+I'm a software developer building web applications and data-driven tools. My work spans frontend and backend development, geospatial and statistical workflows, automation, dashboards, and AI-assisted applications.
 
-- **Focus:** JavaScript, web development, mobile applications, and backend development
-- **Technologies:** Node.js, React, Next.js, and Hapi
-- **Currently learning:** Cloud technology for backend applications
-- **Ask me about:** JavaScript and web development
+- **Languages:** TypeScript, JavaScript, Python, and Go; also HTML, PHP, and SQL
+- **Focus:** Web applications, geospatial tools, data and statistics, automation, and AI-assisted products
+- **Web stack:** Node.js, React, Next.js, and Hapi
+- **Currently learning:** Cloud technologies for backend applications
+- **Ask me about:** JavaScript, web development, and practical data tools
 - **Email:** [adit.widi@gmail.com](mailto:adit.widi@gmail.com)
 
 ## Technologies
