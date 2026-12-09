@@ -78,7 +78,7 @@ def main() -> None:
             f'<text x="{x}" y="105" fill="#58a6ff" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">{html.escape(value)}</text>'
             f'<text x="{x}" y="128" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="12">{html.escape(label)}</text>'
         )
-    stat_body_parts.append('<text x="24" y="153" fill="#6e7681" font-family="Arial,Helvetica,sans-serif" font-size="10">Public, original, non-archived repositories · refreshed weekly</text>')
+    stat_body_parts.append('<text x="24" y="153" fill="#6e7681" font-family="Arial,Helvetica,sans-serif" font-size="10">Public, original, non-archived repositories</text>')
     stats_svg = svg_card("GitHub at a glance", "A snapshot of Adit's public development activity", "\n  ".join(stat_body_parts), 170)
 
     top_languages = sorted(languages.items(), key=lambda item: (-item[1], item[0].lower()))[:5]
