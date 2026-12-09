@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate GitHub profile stats cards from public GitHub repository data only."""
+"""Generate aggregate GitHub stats for owned repositories; never emit repository names or code."""
 
 from __future__ import annotations
 
@@ -14,14 +14,14 @@ from pathlib import Path
 USERNAME = "aditwidi"
 API = "https://api.github.com"
 OUT = Path(__file__).resolve().parents[1] / "assets" / "profile"
+TOKEN = os.environ.get("GITHUB_READ_TOKEN") or os.environ.get("github_read_token")
+if not TOKEN:
+    raise SystemExit("The stored GitHub read token is required to build aggregate stats.")
 HEADERS = {
     "Accept": "application/vnd.github+json",
+    "Authorization": f"Bearer {TOKEN}",
     "User-Agent": "aditwidi-profile-stats-generator",
 }
-# Use the scheduled job's least-privilege stored token to avoid anonymous API rate limits.
-# The API requests only public endpoints; private repo data is never queried.
-if os.environ.get("GITHUB_READ_TOKEN"):
-    HEADERS["Authorization"] = f"Bearer {os.environ['GITHUB_READ_TOKEN']}"
 
 
 def get_json(url: str):
@@ -30,10 +30,10 @@ def get_json(url: str):
         with urllib.request.urlopen(request, timeout=30) as response:
             return json.load(response)
     except urllib.error.HTTPError as error:
-        # Do not dump request headers: they include the secret authorization value.
+        # Avoid logging URLs or request headers; repo URLs can contain private names.
         if error.code == 403 and error.headers.get("X-RateLimit-Remaining") == "0":
-            raise RuntimeError("GitHub API rate limit is exhausted; authenticated token may lack public repository access.") from None
-        raise RuntimeError(f"GitHub API request failed with HTTP {error.code} for {url.split('?')[0]}") from None
+            raise RuntimeError("GitHub API rate limit is exhausted.") from None
+        raise RuntimeError(f"GitHub API request failed with HTTP {error.code}.") from None
 
 
 def fetch_repositories() -> list[dict]:
@@ -41,7 +41,7 @@ def fetch_repositories() -> list[dict]:
     page = 1
     while True:
         batch = get_json(
-            f"{API}/users/{USERNAME}/repos?type=owner&per_page=100&page={page}&sort=updated"
+            f"{API}/user/repos?visibility=all&affiliation=owner&per_page=100&page={page}&sort=updated"
         )
         if not batch:
             break
@@ -49,8 +49,8 @@ def fetch_repositories() -> list[dict]:
         if len(batch) < 100:
             break
         page += 1
-    # The unauthenticated public user endpoint never returns private repositories.
-    return [repo for repo in repos if not repo.get("fork") and not repo.get("archived")]
+    # Keep identifiers only in memory to request language totals; emit only aggregate values.
+    return repos
 
 
 def fetch_language_bytes(repo: dict) -> dict[str, int]:
@@ -80,7 +80,7 @@ def main() -> None:
         for name, count in language_set.items():
             languages[name] = languages.get(name, 0) + int(count)
 
-    stat_items = [("Public projects", str(len(repos))), ("Stars earned", str(stars)), ("Languages used", str(len(languages)))]
+    stat_items = [("Repositories", str(len(repos))), ("Stars", str(stars)), ("Languages", str(len(languages)))]
     stat_body_parts = []
     for index, (label, value) in enumerate(stat_items):
         x = 26 + index * 157
@@ -88,8 +88,8 @@ def main() -> None:
             f'<text x="{x}" y="105" fill="#58a6ff" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">{html.escape(value)}</text>'
             f'<text x="{x}" y="128" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="12">{html.escape(label)}</text>'
         )
-    stat_body_parts.append('<text x="24" y="153" fill="#6e7681" font-family="Arial,Helvetica,sans-serif" font-size="10">Public, original, non-archived repositories</text>')
-    stats_svg = svg_card("GitHub at a glance", "A snapshot of Adit's public development activity", "\n  ".join(stat_body_parts), 170)
+    stat_body_parts.append('<text x="24" y="153" fill="#6e7681" font-family="Arial,Helvetica,sans-serif" font-size="10">Public and private repositories · aggregate stats only</text>')
+    stats_svg = svg_card("GitHub at a glance", "Aggregate activity across Adit's repositories", "\n  ".join(stat_body_parts), 170)
 
     top_languages = sorted(languages.items(), key=lambda item: (-item[1], item[0].lower()))[:5]
     total = sum(languages.values()) or 1
@@ -114,13 +114,18 @@ def main() -> None:
             f'<text x="{x + 15}" y="{y}" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="12">{html.escape(name)}</text>'
             f'<text x="{x + 200}" y="{y}" text-anchor="end" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="11">{percent:.1f}%</text>'
         )
-    lang_body = "\n  ".join(bars + language_lines)
-    langs_svg = svg_card("Top languages", "By source-code bytes across public, original, non-archived repositories", lang_body, 174)
+    langs_svg = svg_card(
+        "Top languages",
+        "By source-code bytes across owned public and private repositories",
+        "\n  ".join(bars + language_lines),
+        174,
+    )
 
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "github-stats.svg").write_text(stats_svg, encoding="utf-8")
     (OUT / "top-languages.svg").write_text(langs_svg, encoding="utf-8")
-    print(f"Generated public stats for {len(repos)} repositories and {len(languages)} languages in {OUT}")
+    # Deliberately report only aggregate counts, never repository metadata.
+    print(f"Generated aggregate stats for {len(repos)} owned repositories and {len(languages)} languages.")
 
 
 if __name__ == "__main__":

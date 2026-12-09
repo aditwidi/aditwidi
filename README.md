@@ -23,14 +23,12 @@ I build practical software that turns complex workflows and data into useful pro
 
 ## GitHub stats
 
-These cards summarize data from my **public repositories**.
-
 <p>
   <a href="https://github.com/aditwidi">
-    <img width="49%" alt="Public GitHub projects, stars, and languages" src="assets/profile/github-stats.svg" />
+    <img width="49%" alt="Aggregate GitHub repository, star, and language statistics" src="assets/profile/github-stats.svg" />
   </a>
   <a href="https://github.com/aditwidi">
-    <img width="49%" alt="Top programming languages in public repositories" src="assets/profile/top-languages.svg" />
+    <img width="49%" alt="Top programming languages across my repositories" src="assets/profile/top-languages.svg" />
   </a>
 </p>
 
