@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TOKEN = os.environ.get("GITHUB_READ_TOKEN") or os.environ.get("github_read_token")
-TARGETS = ["assets/profile/github-stats.svg", "assets/profile/top-languages.svg"]
+TARGETS = ["assets/profile/github-stats.svg", "assets/profile/top-languages.svg", "assets/profile/activity.svg"]
 
 
 def run(args: list[str], *, env: dict[str, str] | None = None) -> None:

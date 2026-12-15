@@ -21,14 +21,20 @@ I build practical software that turns complex workflows and data into useful pro
 
 **Data & infrastructure:** PostgreSQL · Drizzle ORM · Docker
 
-## GitHub stats
+## Personal Overview
 
 <p>
   <a href="https://github.com/aditwidi">
-    <img width="49%" alt="Aggregate GitHub repository, star, and language statistics" src="assets/profile/github-stats.svg" />
+    <img width="49%" alt="Year-to-date commits, merged pull requests, repository count, and stars" src="assets/profile/github-stats.svg" />
   </a>
   <a href="https://github.com/aditwidi">
     <img width="49%" alt="Top programming languages across my repositories" src="assets/profile/top-languages.svg" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/aditwidi">
+    <img width="100%" alt="Monthly commit and merged pull request counts with activity grades" src="assets/profile/activity.svg" />
   </a>
 </p>
 

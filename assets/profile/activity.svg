@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="340" viewBox="0 0 1024 340" role="img" aria-labelledby="title desc">
+  <title id="title">2026 Activity</title>
+  <desc id="desc">Commits authored and pull requests merged · exact monthly totals shown below the chart</desc>
+  <rect x="0.5" y="0.5" width="1023" height="339" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="36" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">2026 Activity</text>
+  <text x="24" y="58" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="11">Commits authored and pull requests merged · exact monthly totals shown below the chart</text>
+  <rect x="748" y="14" width="252" height="58" rx="8" fill="#111820" stroke="#30363d"/>
+  <text x="764" y="35" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="9">YEAR-TO-DATE GRADE</text>
+  <text x="764" y="59" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">B+</text>
+  <text x="832" y="39" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="9">COMMITS</text>
+  <text x="832" y="58" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">4089</text>
+  <text x="914" y="39" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="9">MERGED PRs</text>
+  <text x="914" y="58" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">0</text>
+  <text x="64.7" y="94" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">A+</text>
+  <rect x="50.7" y="110.0" width="12" height="112.0" rx="2" fill="#58a6ff"/>
+  <text x="64.7" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Jan</text>
+  <text x="64.7" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">734 commits</text>
+  <text x="64.7" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="146.0" y="94" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">A</text>
+  <rect x="132.0" y="144.6" width="12" height="77.4" rx="2" fill="#58a6ff"/>
+  <text x="146.0" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Feb</text>
+  <text x="146.0" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">507 commits</text>
+  <text x="146.0" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="227.3" y="94" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">A−</text>
+  <rect x="213.3" y="156.4" width="12" height="65.6" rx="2" fill="#58a6ff"/>
+  <text x="227.3" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Mar</text>
+  <text x="227.3" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">430 commits</text>
+  <text x="227.3" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="308.7" y="94" text-anchor="middle" fill="#79c0ff" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">B</text>
+  <rect x="294.7" y="175.6" width="12" height="46.4" rx="2" fill="#58a6ff"/>
+  <text x="308.7" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Apr</text>
+  <text x="308.7" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">304 commits</text>
+  <text x="308.7" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="390.0" y="94" text-anchor="middle" fill="#e3b341" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">C+</text>
+  <rect x="376.0" y="191.3" width="12" height="30.7" rx="2" fill="#58a6ff"/>
+  <text x="390.0" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">May</text>
+  <text x="390.0" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">201 commits</text>
+  <text x="390.0" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="471.3" y="94" text-anchor="middle" fill="#79c0ff" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">B+</text>
+  <rect x="457.3" y="163.9" width="12" height="58.1" rx="2" fill="#58a6ff"/>
+  <text x="471.3" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Jun</text>
+  <text x="471.3" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">381 commits</text>
+  <text x="471.3" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="552.7" y="94" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">A−</text>
+  <rect x="538.7" y="156.7" width="12" height="65.3" rx="2" fill="#58a6ff"/>
+  <text x="552.7" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Jul</text>
+  <text x="552.7" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">428 commits</text>
+  <text x="552.7" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="634.0" y="94" text-anchor="middle" fill="#79c0ff" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">B+</text>
+  <rect x="620.0" y="164.9" width="12" height="57.1" rx="2" fill="#58a6ff"/>
+  <text x="634.0" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Aug</text>
+  <text x="634.0" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">374 commits</text>
+  <text x="634.0" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="715.3" y="94" text-anchor="middle" fill="#e3b341" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">C+</text>
+  <rect x="701.3" y="186.1" width="12" height="35.9" rx="2" fill="#58a6ff"/>
+  <text x="715.3" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Sep</text>
+  <text x="715.3" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">235 commits</text>
+  <text x="715.3" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="796.7" y="94" text-anchor="middle" fill="#e3b341" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">C+</text>
+  <rect x="782.7" y="181.4" width="12" height="40.6" rx="2" fill="#58a6ff"/>
+  <text x="796.7" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Oct</text>
+  <text x="796.7" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">266 commits</text>
+  <text x="796.7" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="878.0" y="94" text-anchor="middle" fill="#e3b341" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">C</text>
+  <rect x="864.0" y="197.4" width="12" height="24.6" rx="2" fill="#58a6ff"/>
+  <text x="878.0" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Nov</text>
+  <text x="878.0" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">161 commits</text>
+  <text x="878.0" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <text x="959.3" y="94" text-anchor="middle" fill="#e3b341" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">C</text>
+  <rect x="945.3" y="211.6" width="12" height="10.4" rx="2" fill="#58a6ff"/>
+  <text x="959.3" y="239" text-anchor="middle" fill="#c9d1d9" font-family="Arial,Helvetica,sans-serif" font-size="11">Dec</text>
+  <text x="959.3" y="256" text-anchor="middle" fill="#8fc6ff" font-family="Arial,Helvetica,sans-serif" font-size="9">68 commits</text>
+  <text x="959.3" y="270" text-anchor="middle" fill="#7ee787" font-family="Arial,Helvetica,sans-serif" font-size="9">0 merged PRs</text>
+  <line x1="24" y1="222" x2="1000" y2="222" stroke="#46515e"/>
+  <line x1="24" y1="295" x2="1000" y2="295" stroke="#252d37"/>
+  <text x="24" y="318" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="10">Grades compare each month with your own completed-month averages; they describe activity, not coding skill.</text>
+  <text x="1000" y="318" text-anchor="end" fill="#6e7681" font-family="Arial,Helvetica,sans-serif" font-size="10">Counts through Dec 15 · Asia/Shanghai · aggregate activity</text>
+</svg>
